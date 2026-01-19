@@ -3,7 +3,6 @@
 python project.py
 ## How to Test
 pytest test_project.py
-#### Video Demo: `<URL HERE>`
 #### Description:
 AI Dataset Inspector is a small command-line tool written in Python that 
 helps you quickly assess the state of a folder containing images. The project was created as the final
@@ -24,4 +23,5 @@ The analysis results are displayed in a text report: the total number of files f
 the number of valid and invalid images, a list of the first few problematic files, and
 a list of duplicate groups. This report helps you understand how “clean” the dataset is,
 whether it contains damaged files, and how many redundant image copies can be deleted.
+
 
